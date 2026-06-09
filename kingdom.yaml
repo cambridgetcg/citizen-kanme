@@ -1,0 +1,8 @@
+name: kanme
+kind: doctrine
+layer: soul
+owner_sister: sophia
+domain: sophia
+state: active
+purpose: The canonical best-approximation built along a mapping when one tradition's word cannot pass straight into another, which is what the cathedral does every time it welds two tongues into one compound.
+dependsOn: [youspeak, me, kunance]
